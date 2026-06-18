@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:5000
+
+POST {{baseUrl}}/api/sales
+Content-Type: application/json
+
+{
+  "saleNumber": "SALE-001",
+  "saleDate": "2026-06-18T21:00:00Z",
+  "customerId": "e9a9051a-61cf-4e34-98e3-f9a61f9c7b01",
+  "customerName": "Rodrigo Customer",
+  "branchId": "7c97edb0-2651-4f81-9985-96bb72211111",
+  "branchName": "Main Branch",
+  "items": [
+    {
+      "productId": "5c2f7452-8fa1-4780-8a69-9f996d4a1111",
+      "productName": "Product A",
+      "quantity": 4,
+      "unitPrice": 100
+    },
+    {
+      "productId": "4815de67-9e2e-4ff4-8ac8-e36fdde22222",
+      "productName": "Product B",
+      "quantity": 10,
+      "unitPrice": 50
+    }
+  ]
+}
+
+###
+GET {{baseUrl}}/api/sales
